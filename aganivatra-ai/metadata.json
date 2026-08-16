@@ -1,0 +1,6 @@
+{
+  "name": "Aganivatra AI",
+  "description": "Unified intelligent AI workspace featuring multi-modal conversations, VijraCode engine, image generation, voice interaction, and projects.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
